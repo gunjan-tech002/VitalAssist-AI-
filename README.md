@@ -60,8 +60,8 @@ Follow these instructions to set up and run the MediBot AI locally on your machi
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Asvix-04/Medibot-AI.git
-cd Medibot-AI
+git clone https://github.com/gunjan-tech002/VitalAssist-AI-.git
+cd VitalAssist-AI-
 ````
 
 ---
@@ -156,4 +156,4 @@ We welcome contributions! Please fork the repo, create a new branch for your fea
 
 ## Contact
 
-For suggestions, issues, or business inquiries, feel free to open an issue or contact us at **(asvix2025@gmail.com)**.
+For suggestions, issues, or business inquiries, feel free to open an issue 
